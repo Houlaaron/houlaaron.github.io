@@ -77,7 +77,7 @@ nimm.onclick = () => { const an = stufe === 'leer'; stufe = an ? 'vorschlag' : '
 // Aarons Zusage: Antwort in maximal 12 Stunden. Die Bestätigung nennt die Uhrzeit
 const frist = () => { const j = new Date(), d = new Date(j.getTime() + 12 * 36e5), t = d.getDate() === j.getDate() ? 'heute' : 'morgen'; return `${t} um ${d.getHours()}:${String(d.getMinutes()).padStart(2, '0')} Uhr`; };
 // 4 Senden
-const alles = () => { const d = new FormData(form), o = {}; for (const [k, v] of d) if (v && !['offen', 'mehrere', '_gotcha', 'Datenschutz'].includes(k)) o[k] = o[k] ? `${o[k]}, ${v}` : v; if (!o.Datum) o.Datum = 'steht noch nicht fest'; return o; };
+const alles = () => { const d = new FormData(form), o = {}; for (const [k, v] of d) if (v && !['offen', 'mehrere', '_gotcha', 'Datenschutz'].includes(k)) o[k] = o[k] ? `${o[k]}, ${v}` : v; return { Anlass: o.Anlass, Datum: 'steht noch nicht fest', ...o }; };
 const zeilen = o => Object.entries(o).map(([k, v]) => `${{ name: 'Name', email: 'E-Mail' }[k] || k}: ${v}`).join('\r\n');
 // Das Google-Skript erkennt an der Kennung, wenn dieselbe Anfrage nach einer Störung noch einmal kommt. Geänderte Angaben bekommen eine neue
 let kennung = '', dazu = ''; const kennt = o => { const s = JSON.stringify(o); if (s !== dazu) { dazu = s; kennung = crypto.randomUUID?.() || Array.from(crypto.getRandomValues(new Uint8Array(16)), x => x.toString(16).padStart(2, '0')).join(''); } return kennung; };
