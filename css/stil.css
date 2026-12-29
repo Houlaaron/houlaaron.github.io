@@ -134,8 +134,8 @@ html:not(.bereit) .kopf::before{transition:none}   /* beim Laden kein Überblend
   .daneben{right:var(--r);width:auto;bottom:calc(var(--guck) + clamp(12px,2.6cqh,34px))}
   .haengt{--text:190px;right:auto;left:53%;translate:-50% 0;height:min(calc((var(--frei) - var(--text) - 8px)/.668),106cqw);bottom:calc(var(--guck) + var(--text) - 12px)}
 }
-@media (max-aspect-ratio:1/1){.konzert .haengt{--text:244px}}
-@media (min-width:700px) and (max-aspect-ratio:1/1){.daneben{grid-template-columns:minmax(0,1fr) minmax(0,1fr);align-items:end;gap:36px}.konzert .haengt{--text:190px}}
+@media (max-aspect-ratio:1/1){.event .haengt{--text:244px}}
+@media (min-width:700px) and (max-aspect-ratio:1/1){.daneben{grid-template-columns:minmax(0,1fr) minmax(0,1fr);align-items:end;gap:36px}.event .haengt{--text:190px}}
 /* .laeuft: jedes Blatt bleibt oben liegen, bis das nächste es zugedeckt hat */
 .laeuft::after{content:'';display:block;height:100vh;height:100svh}   /* ein Block, kein Innenabstand: nur so bleibt auch das letzte Blatt liegen, bis es zugedeckt ist */
 .laeuft .szene{position:sticky;top:0}
@@ -149,8 +149,8 @@ html:not(.bereit) .kopf::before{transition:none}   /* beim Laden kein Überblend
 .davor .szene{background:none;box-shadow:none}
 .davor .blatt::after{display:none}
 .wer>.ruf{z-index:0}
-.winkt .event{animation:wink .95s var(--weich) 2 .1s}
-.winkt .event .ruf i{animation:zeigt .95s var(--weich) 2 .1s}
+.winkt .konzert{animation:wink .95s var(--weich) 2 .1s}
+.winkt .konzert .ruf i{animation:zeigt .95s var(--weich) 2 .1s}
 @keyframes wink{0%,100%{transform:none}38%{transform:translate3d(0,-22px,0)}}
 @keyframes zeigt{0%,100%{transform:none}38%{transform:translate3d(0,6px,0)}}
 
@@ -331,9 +331,9 @@ html:not(.bereit) .kopf::before{transition:none}   /* beim Laden kein Überblend
 }
 
 /* Kleine Handys: weniger Text, damit der Pass Platz behält */
-@media (max-aspect-ratio:1/1) and (max-height:760px){.mehr-platz{display:none}.haengt{--text:188px}.konzert .haengt{--text:236px}}
-@media (max-width:374px){.event .haengt{--text:214px}}
-@media (max-width:350px){.konzert .haengt{--text:280px}.portrait .haengt{--text:216px}}
+@media (max-aspect-ratio:1/1) and (max-height:760px){.mehr-platz{display:none}.haengt{--text:188px}.event .haengt{--text:236px}}
+@media (max-width:374px){.konzert .haengt{--text:214px}}
+@media (max-width:350px){.event .haengt{--text:280px}.portrait .haengt{--text:216px}}
 @media (max-aspect-ratio:1/1) and (max-height:600px){.daneben p:first-child{display:none}}
 @media (max-height:500px){.szene{min-height:340px}.daneben p:first-child,.ruf-an{display:none}}
 

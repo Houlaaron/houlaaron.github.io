@@ -44,9 +44,9 @@ void main(){
   float innen=1.-smoothstep(-px,px,kasten(p,vec2(.5,${(HOCH / 2).toFixed(4)}),.015));
   // Foto als Fenster: der Hintergrund liegt tiefer als die Personen und verschiebt sich, wenn der Pass schwingt
   vec2 f=vec2(p.x+.5,(${(HOCH / 2).toFixed(4)}-p.y)/${FOTO.toFixed(4)});vec2 z=b.xy/max(b.z,.35);z.y=-z.y;
-  vec2 h=(f-.5-clamp(z*tiefe.x,-.036,.036))/1.08+.5,fv=(f-.5-clamp(z*tiefe.y,-.02,.02))/1.08+.5;vec3 B=texture(hinten,h).rgb;vec4 V=texture(vorn,fv);
+  vec2 h=(f-.5-clamp(z*tiefe.x,-.036,.036))/1.08+.5,fv=(f-.5-clamp(z*tiefe.y,-.02,.02))/1.08+.5;vec3 B=texture(hinten,h,-.6).rgb;vec4 V=texture(vorn,fv,-.6);
   // Aufschrift nur auf Aarons Bild: liegt zwischen Hintergrund und Person, darunter wird der Hintergrund etwas dunkler
-  if(name>.5){float d=texture(druck,f).a;B=mix(B*mix(.36,1.,smoothstep(.1,.5,f.y)),vec3(1.),d);}vec3 c=V.rgb+B*(1.-V.a);
+  if(name>.5){float d=texture(druck,f,-.5).a;B=mix(B*mix(.36,1.,smoothstep(.1,.5,f.y)),vec3(1.),d);}vec3 c=V.rgb+B*(1.-V.a);
   vec3 k=mix(vec3(.80,.82,.84),c,innen);float al=mix(.34,1.,innen);
   float rand=smoothstep(-.014,-.003,aus);al=mix(al,.62,rand*(1.-innen));                              // geschmolzene Kante der Folie
   // Folie: leicht wellig, spiegelt die Leuchtflächen
