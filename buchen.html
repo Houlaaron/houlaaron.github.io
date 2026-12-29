@@ -1,0 +1,76 @@
+<!doctype html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Termin anfragen | Aaron Views</title>
+<meta name="description" content="Fotograf oder Kameramann für Ihr Konzert, Event oder Portrait anfragen. Anlass, Datum und Ort nennen, Antwort in maximal 12 Stunden.">
+<link rel="canonical" href="https://houlaaron.github.io/buchen.html">
+<meta property="og:type" content="website"><meta property="og:locale" content="de_DE"><meta property="og:title" content="Termin anfragen | Aaron Views"><meta property="og:description" content="Fotograf oder Kameramann für Ihr Konzert, Event oder Portrait anfragen. Anlass, Datum und Ort nennen, Antwort in maximal 12 Stunden."><meta property="og:url" content="https://houlaaron.github.io/buchen.html"><meta property="og:image" content="https://houlaaron.github.io/img/teilen.jpg"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630"><meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#D3D7D9">
+<link rel="icon" href="img/zeichen.svg" type="image/svg+xml"><link rel="icon" href="img/zeichen.png" type="image/png" sizes="64x64"><link rel="apple-touch-icon" href="img/zeichen-180.png">
+<link rel="preload" href="schrift/archivo.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="css/stil.css">
+
+<script>/* Seitenübergang: vom Einstieg ins Portfolio wandert das große Wort mit. Wer sehr schnell weiterklickt, bricht den Übergang ab, das ist kein Fehler. Muss vor dem ersten Bild stehen */
+const benannt = (e, v) => { if (!e) return; const r = e.getBoundingClientRect(); if (r.bottom < 0 || r.top > innerHeight) return; e.style.viewTransitionName = 'wort'; v.finished.catch(() => {}).then(() => { e.style.viewTransitionName = ''; }); };
+const bereich = u => (new URL(u).hash || '#konzert').slice(1).replace(/\W/g, '');
+addEventListener('pageswap', e => { const v = e.viewTransition, z = e.activation && e.activation.entry && e.activation.entry.url; if (v && z && z.includes('portfolio.html')) benannt(document.querySelector(`.davor:not([hidden]) .${bereich(z)} .satz b`) || document.querySelector(`.szene.${bereich(z)} .satz b`), v); });
+addEventListener('pagereveal', e => { if (e.viewTransition) benannt(document.querySelector(`.k-${bereich(location.href)} .wort b`), e.viewTransition); });
+for (const n of ['pageswap', 'pagereveal']) addEventListener(n, e => { const v = e.viewTransition; if (v) for (const x of [v.ready, v.finished, v.updateCallbackDone]) x.catch(() => {}); });</script>
+</head>
+<body>
+<a class="sprung" href="#inhalt">Zum Inhalt springen</a>
+<header class="kopf">
+  <a class="marke" href="./">Aaron Views</a>
+  <nav aria-label="Hauptmenü"><a href="portfolio.html">Portfolio</a><a href="./#leistungen">Leistungen</a><a href="./#film">Film</a><a class="tel" href="tel:+4917621951870">+49 176 21951870</a></nav>
+  <button class="menue-knopf" type="button">Menü</button>
+  
+</header>
+<dialog class="menue" aria-label="Menü"><button class="zu" type="button">Schließen</button>
+  <nav aria-label="Menü"><a href="./">Start</a><a href="portfolio.html">Portfolio</a><a href="./#leistungen">Leistungen</a><a href="./#film">Film</a><a href="buchen.html">Termin anfragen</a></nav>
+  <address><a href="tel:+4917621951870">+49 176 21951870</a><a href="mailto:aaronkarasekfoto@gmail.com">aaronkarasekfoto@gmail.com</a></address></dialog>
+<main id="inhalt" class="buchung haus" data-ton="hell" data-kopf="halb">
+  <form action="mailto:aaronkarasekfoto@gmail.com" method="POST" enctype="text/plain" data-weg="mail" data-mail="aaronkarasekfoto@gmail.com">
+    <p class="stand"><i aria-hidden="true"></i><span aria-live="polite">Schritt 1 von 4</span></p>
+    <fieldset><legend><h1 class="gross" tabindex="-1">Was steht an?</h1></legend>
+      <div class="wahl"><label><input type="radio" name="Anlass" value="Konzert oder Festival" data-art="konzert"><span>Konzert oder Festival</span><i><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 9 7 7 7-7"/></svg></i></label><label><input type="radio" name="Anlass" value="Event oder Feier" data-art="event"><span>Event oder Feier</span><i><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 9 7 7 7-7"/></svg></i></label><label><input type="radio" name="Anlass" value="Portrait oder Team" data-art="portrait"><span>Portrait oder Team</span><i><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 9 7 7 7-7"/></svg></i></label><label><input type="radio" name="Anlass" value="Film" data-art="film"><span>Film</span><i><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 9 7 7 7-7"/></svg></i></label><label><input type="radio" name="Anlass" value="Reportage" data-art="reportage"><span>Reportage</span><i><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 9 7 7 7-7"/></svg></i></label><label><input type="radio" name="Anlass" value="Hochzeit" data-art="hochzeit"><span>Hochzeit</span><i><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 9 7 7 7-7"/></svg></i></label><label><input type="radio" name="Anlass" value="Etwas anderes" data-art="anderes"><span>Etwas anderes</span><i><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 9 7 7 7-7"/></svg></i></label></div></fieldset>
+    <fieldset><legend><h1 class="gross" tabindex="-1">Wann?</h1></legend>
+      <div class="wann"><div class="kalender"><header><button type="button" aria-label="Vorheriger Monat"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" aria-hidden="true"><path d="M15 4 7 12l8 8"/></svg></button><label class="monat"><span class="nur-vorlesen">Monat wählen</span><select></select><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" aria-hidden="true"><path d="m5 9 7 7 7-7"/></svg></label><button type="button" aria-label="Nächster Monat"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" aria-hidden="true"><path d="m9 4 8 8-8 8"/></svg></button></header><div class="tage" role="group" aria-label="Tag wählen"></div><p class="tipp" aria-live="polite"></p></div>
+      <input type="hidden" name="Datum">
+      <div class="chips"><label class="chip"><input type="checkbox" name="mehrere" value="ja">Mehrere Tage</label><label class="chip"><input type="checkbox" name="offen" value="ja">Steht noch nicht fest</label></div></div></fieldset>
+    <fieldset><legend><h1 class="gross" tabindex="-1">Wo und wie lange?</h1></legend>
+      <div class="felder">
+        <div class="zwei ortzeile"><div class="feld"><label for="ort">Ort</label><input id="ort" name="Ort" autocomplete="off" placeholder="Stadt oder Adresse"></div>
+        <div class="feld" id="f-personen"><label for="personen"><span>Wie viele Gäste?</span> <small>(freiwillig)</small></label><input id="personen" name="Personen" autocomplete="off" placeholder="Ungefähr reicht"></div></div>
+        <div class="feld" role="group" aria-labelledby="t-bedarf"><span class="titel" id="t-bedarf">Das brauche ich</span><div class="chips"><label class="chip"><input type="checkbox" name="Bedarf" value="Fotos">Fotos</label><label class="chip"><input type="checkbox" name="Bedarf" value="Video">Video</label><label class="chip"><input type="checkbox" name="Bedarf" value="Ton">Ton</label><label class="chip"><input type="checkbox" name="Bedarf" value="Social Clips">Social Clips</label><label class="chip"><input type="checkbox" name="Bedarf" value="Beratung">Beratung</label></div></div>
+        <div class="feld" role="group" aria-labelledby="t-dauer"><span class="titel" id="t-dauer">Dauer</span><div class="chips"><label class="chip"><input type="radio" name="Dauer" value="Bis 2 Stunden">Bis 2 Stunden</label><label class="chip"><input type="radio" name="Dauer" value="Halber Tag">Halber Tag</label><label class="chip"><input type="radio" name="Dauer" value="Ein Abend">Ein Abend</label><label class="chip"><input type="radio" name="Dauer" value="Ganzer Tag">Ganzer Tag</label><label class="chip"><input type="radio" name="Dauer" value="Mehrere Tage">Mehrere Tage</label><label class="chip"><input type="radio" name="Dauer" value="Noch offen">Noch offen</label></div></div>
+        <div class="feld" role="group" aria-labelledby="t-eilt"><span class="titel" id="t-eilt">Bis wann brauchen Sie das Ergebnis? <small>(freiwillig)</small></span><div class="chips"><label class="chip"><input type="radio" name="Lieferwunsch" value="Noch am selben Tag">Noch am selben Tag</label><label class="chip"><input type="radio" name="Lieferwunsch" value="Nach ein paar Tagen">Nach ein paar Tagen</label><label class="chip"><input type="radio" name="Lieferwunsch" value="Kein Zeitdruck">Kein Zeitdruck</label></div></div>
+        <p>Der Preis richtet sich nach Dauer, Nachbearbeitung, Nutzung und Anfahrt. Sie bekommen ihn vorab im Angebot.</p>
+      </div></fieldset>
+    <fieldset><legend><h1 class="gross" tabindex="-1">Wie erreiche ich Sie?</h1></legend>
+      <div class="felder">
+        <div class="zwei"><div class="feld"><label for="name">Name</label><input id="name" name="name" autocomplete="name" required></div><div class="feld" id="f-firma"><label for="firma">Firma <small>(freiwillig)</small></label><input id="firma" name="Firma" autocomplete="organization"></div></div>
+        <div class="feld" role="group" aria-labelledby="t-weg"><span class="titel" id="t-weg">E-Mail oder Telefon, eins von beiden reicht</span>
+          <div class="zwei"><div class="feld"><label for="mail">E-Mail</label><input id="mail" name="email" type="email" autocomplete="email"></div><div class="feld"><label for="tel">Telefon, wenn Sie lieber sprechen</label><input id="tel" name="Telefon" type="tel" autocomplete="tel"></div></div></div>
+        <input class="falle" name="_gotcha" tabindex="-1" autocomplete="off" aria-hidden="true">
+      </div></fieldset>
+    <div class="nachricht"><div class="kopfzeile"><label for="text">Ihre Nachricht <small>(freiwillig)</small></label><button class="nimm" type="button" hidden>Text übernehmen</button></div>
+      <textarea id="text" name="Nachricht" rows="4" placeholder="Uhrzeit, Ablauf, Wunschmotive"></textarea><p class="gesagt" id="gesagt" aria-live="polite"></p></div>
+    <label class="haekchen"><input type="checkbox" name="Datenschutz" value="ja" required><span>Ich stimme zu, dass meine Angaben zur Bearbeitung der Anfrage gespeichert werden. Mehr in der <a href="datenschutz.html" target="_blank">Datenschutzerklärung</a>.</span></label>
+    <div class="weiter"><p class="fehler" id="fehler" role="alert"></p><button class="knopf" type="submit">Anfrage senden</button><button class="zweit" type="button" hidden>Zurück</button><p class="frei"><span hidden>Unverbindlich und kostenlos.</span> Antwort in maximal 12&nbsp;Stunden.</p></div>
+    <p>Lieber direkt? <a href="tel:+4917621951870">+49 176 21951870</a> oder <a href="mailto:aaronkarasekfoto@gmail.com">E-Mail</a></p>
+  </form>
+  <div class="danke" hidden><h1 class="riesig" tabindex="-1">Fast fertig, <span></span>.</h1><p class="mittel mass">Ihre Anfrage steht als <span class="fest">E-Mail</span> in Ihrem Mailprogramm. Bitte dort noch auf „Senden“ tippen, erst dann kommt sie bei mir an. Danach haben Sie in maximal 12&nbsp;Stunden eine Antwort.</p><p class="wege"><a class="knopf nochmal">E-Mail noch einmal öffnen</a><button class="zweit aendern" type="button">Angaben ändern</button></p><p class="mass">Es hat sich nichts geöffnet? Kopieren Sie den Text und schicken Sie ihn an <a href="mailto:aaronkarasekfoto@gmail.com">aaronkarasekfoto@gmail.com</a>. <button class="zweit kopieren" type="button">Text kopieren</button> <span class="kopiert" role="status"></span></p><dl></dl></div>
+  <div class="haken" data-ton="dunkel" data-nur="schmal" data-kopf="klar"><div class="haenger" aria-hidden="true"></div><div class="streifen" aria-hidden="true"><b></b><span></span></div></div>
+</main>
+<script type="module" src="js/buchen.js"></script>
+<footer class="fuss" data-ton="dunkel">
+  <div class="oben">
+    <address><span class="direkt"><span>Tel.:</span> <a href="tel:+4917621951870">+49 176 21951870</a></span><span class="direkt"><span>E-Mail:</span> <a href="mailto:aaronkarasekfoto@gmail.com">aaronkarasekfoto@gmail.com</a></span><span class="leise">Düsseldorf, Einsätze in NRW und bundesweit</span></address>
+    <nav aria-label="Fußbereich"><a href="portfolio.html">Portfolio</a><a href="buchen.html">Termin anfragen</a><a href="https://instagram.com/aaron.views" rel="noopener">Instagram</a><a href="impressum.html">Impressum</a><a href="datenschutz.html">Datenschutz</a><a href="agb.html">AGB</a></nav>
+  </div>
+  <p class="name" aria-hidden="true">Aaron Views</p>
+</footer>
+</body>
+</html>

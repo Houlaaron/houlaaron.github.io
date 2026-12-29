@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://houlaaron.github.io/sitemap.xml

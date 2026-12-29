@@ -1,0 +1,82 @@
+<!doctype html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Datenschutz | Aaron Views</title>
+<meta name="description" content="Datenschutzerklärung von Aaron Views.">
+<link rel="canonical" href="https://houlaaron.github.io/datenschutz.html">
+<meta property="og:type" content="website"><meta property="og:locale" content="de_DE"><meta property="og:title" content="Datenschutz | Aaron Views"><meta property="og:description" content="Datenschutzerklärung von Aaron Views."><meta property="og:url" content="https://houlaaron.github.io/datenschutz.html"><meta property="og:image" content="https://houlaaron.github.io/img/teilen.jpg"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630"><meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#D3D7D9">
+<link rel="icon" href="img/zeichen.svg" type="image/svg+xml"><link rel="icon" href="img/zeichen.png" type="image/png" sizes="64x64"><link rel="apple-touch-icon" href="img/zeichen-180.png">
+<link rel="preload" href="schrift/archivo.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="css/stil.css">
+
+<script>/* Seitenübergang: vom Einstieg ins Portfolio wandert das große Wort mit. Wer sehr schnell weiterklickt, bricht den Übergang ab, das ist kein Fehler. Muss vor dem ersten Bild stehen */
+const benannt = (e, v) => { if (!e) return; const r = e.getBoundingClientRect(); if (r.bottom < 0 || r.top > innerHeight) return; e.style.viewTransitionName = 'wort'; v.finished.catch(() => {}).then(() => { e.style.viewTransitionName = ''; }); };
+const bereich = u => (new URL(u).hash || '#konzert').slice(1).replace(/\W/g, '');
+addEventListener('pageswap', e => { const v = e.viewTransition, z = e.activation && e.activation.entry && e.activation.entry.url; if (v && z && z.includes('portfolio.html')) benannt(document.querySelector(`.davor:not([hidden]) .${bereich(z)} .satz b`) || document.querySelector(`.szene.${bereich(z)} .satz b`), v); });
+addEventListener('pagereveal', e => { if (e.viewTransition) benannt(document.querySelector(`.k-${bereich(location.href)} .wort b`), e.viewTransition); });
+for (const n of ['pageswap', 'pagereveal']) addEventListener(n, e => { const v = e.viewTransition; if (v) for (const x of [v.ready, v.finished, v.updateCallbackDone]) x.catch(() => {}); });</script>
+</head>
+<body>
+<a class="sprung" href="#inhalt">Zum Inhalt springen</a>
+<header class="kopf">
+  <a class="marke" href="./">Aaron Views</a>
+  <nav aria-label="Hauptmenü"><a href="portfolio.html">Portfolio</a><a href="./#leistungen">Leistungen</a><a href="./#film">Film</a><a class="tel" href="tel:+4917621951870">+49 176 21951870</a></nav>
+  <button class="menue-knopf" type="button">Menü</button>
+  <a class="knopf" href="buchen.html">Termin anfragen</a>
+</header>
+<dialog class="menue" aria-label="Menü"><button class="zu" type="button">Schließen</button>
+  <nav aria-label="Menü"><a href="./">Start</a><a href="portfolio.html">Portfolio</a><a href="./#leistungen">Leistungen</a><a href="./#film">Film</a><a href="buchen.html">Termin anfragen</a></nav>
+  <address><a href="tel:+4917621951870">+49 176 21951870</a><a href="mailto:aaronkarasekfoto@gmail.com">aaronkarasekfoto@gmail.com</a></address></dialog>
+<main id="inhalt" class="recht haus" data-ton="hell">
+<h1 class="gross">Datenschutz&shy;erklärung</h1>
+<article>
+<h2>Das Wichtigste zuerst</h2>
+<ul><li>Diese Website setzt keine Cookies und wertet nicht aus, was Sie hier tun.</li><li>Was Sie ins Anfrageformular schreiben, nutze ich nur für Ihre Anfrage.</li><li>Videos lädt YouTube erst, wenn Sie eines anklicken.</li></ul>
+<h2>1. Wer verantwortlich ist</h2>
+<p>Aaron Karasek<br>Joachimstraße 47<br>40547 Düsseldorf<br>Telefon: <a href="tel:+4917621951870">+49 176 21951870</a><br>E-Mail: <a href="mailto:aaronkarasekfoto@gmail.com">aaronkarasekfoto@gmail.com</a></p>
+<h2>2. Besuch der Website</h2>
+<p>Die Website liegt bei GitHub Pages. Der Anbieter ist GitHub B.V., Prins Bernhardplein 200, 1097 JB Amsterdam, Niederlande, zusammen mit GitHub, Inc., 88 Colin P. Kelly Jr. Street, San Francisco, CA 94107, USA. Rufen Sie eine Seite auf, speichert GitHub nach <a href="https://docs.github.com/de/pages/getting-started-with-github-pages/what-is-github-pages#data-collection" rel="noopener">eigenen Angaben</a> Ihre IP-Adresse aus Sicherheitsgründen. Ich selbst sehe diese Daten nicht.</p>
+<p>Ohne die IP-Adresse lässt sich keine Website ausliefern. Rechtsgrundlage ist Art.&nbsp;6 Abs.&nbsp;1 lit.&nbsp;f DSGVO, mein berechtigtes Interesse ist der sichere Betrieb der Website. Dabei können Daten in die USA gelangen. GitHub nimmt nach eigenen Angaben am Datenschutzrahmen EU-USA teil (Art.&nbsp;45 DSGVO). Wie GitHub mit Daten umgeht und wie lange es sie speichert, steht in der <a href="https://docs.github.com/de/site-policy/privacy-policies/github-general-privacy-statement" rel="noopener">Datenschutzerklärung von GitHub</a>.</p>
+<p>Schriften, Bilder und Programme liegen ebenfalls dort. Dafür gehen keine Daten an andere Anbieter.</p>
+<h2>3. Zwischenspeicher im Anfrageformular</h2>
+<p>Damit Sie nichts doppelt eintippen, merkt sich Ihr Browser Ihre Eingaben im Anfrageformular, bis Sie den Tab schließen. Bis dahin bleiben sie auf Ihrem Gerät. Das ist für das Formular nötig und deshalb ohne Einwilligung erlaubt (§&nbsp;25 Abs.&nbsp;2 Nr.&nbsp;2 TDDDG).</p>
+<h2>4. Anfrage über das Formular</h2>
+<p>Ich verarbeite Ihre Angaben zu Anlass, Termin und Ort, Ihren Namen, Ihre E-Mail-Adresse oder Telefonnummer und alles, was Sie freiwillig ergänzen. Damit beantworte ich Ihre Anfrage und erstelle ein Angebot. Rechtsgrundlagen sind die Vorbereitung eines Vertrags auf Ihre Anfrage hin (Art.&nbsp;6 Abs.&nbsp;1 lit.&nbsp;b DSGVO) und Ihre Einwilligung im Formular (Art.&nbsp;6 Abs.&nbsp;1 lit.&nbsp;a DSGVO).</p>
+<p>Ohne Namen und einen Kontaktweg kann ich Ihnen nicht antworten. Die freiwilligen Felder können Sie leer lassen.</p>
+<p>Das Formular selbst schickt nichts ab. Es schreibt Ihre Angaben in eine E-Mail in Ihrem Mailprogramm. Erst wenn Sie diese E-Mail absenden, kommen die Angaben bei mir an. Wo mein Postfach liegt, steht im nächsten Abschnitt.</p>
+<p>Möchten Sie das nicht, rufen Sie mich an oder schreiben Sie mir direkt eine E-Mail.</p>
+<h2>5. E-Mail und Telefon</h2>
+<p>Wenn Sie mir schreiben oder mich anrufen, nutze ich Ihre Angaben, um Ihr Anliegen zu bearbeiten. Rechtsgrundlage ist Art.&nbsp;6 Abs.&nbsp;1 lit.&nbsp;b DSGVO, wenn es um einen Auftrag geht, sonst Art.&nbsp;6 Abs.&nbsp;1 lit.&nbsp;f DSGVO. Mein berechtigtes Interesse ist dann, Ihnen zu antworten.</p>
+<p>Mein E-Mail-Postfach liegt bei Google (Google Ireland Limited, Gordon House, Barrow Street, Dublin 4, Irland). Dabei können Daten in die USA gelangen. Google stützt sich dafür nach <a href="https://policies.google.com/privacy/frameworks?hl=de" rel="noopener">eigenen Angaben</a> auf den Datenschutzrahmen EU-USA (Art.&nbsp;45 DSGVO).</p>
+<h2>6. Wie lange ich Ihre Angaben speichere</h2>
+<ul><li>Ohne Auftrag: Ich lösche Ihre Anfrage spätestens sechs Monate nach unserem letzten Kontakt, auch aus meinem Postfach.</li><li>Mit Auftrag: Rechnungen und andere Buchungsbelege bewahre ich acht Jahre auf, geschäftliche Briefe und E-Mails sechs Jahre. Das schreibt §&nbsp;147 der Abgabenordnung vor. Die Frist beginnt am Ende des jeweiligen Kalenderjahres.</li></ul>
+<h2 id="youtube">7. YouTube-Videos</h2>
+<p>Die Dokumentationen auf der Startseite und im Portfolio liegen bei YouTube (Google Ireland Limited, Gordon House, Barrow Street, Dublin 4, Irland). Bis zu Ihrem Klick sehen Sie nur ein Vorschaubild, das auf dieser Website liegt. Erst wenn Sie ein Video anklicken, lädt es von YouTube. Dann erhält Google unter anderem Ihre IP-Adresse und kann Cookies oder ähnliche Techniken einsetzen. Dabei können Daten in die USA gelangen, auch hier stützt sich Google auf den Datenschutzrahmen EU-USA.</p>
+<p>Rechtsgrundlage ist Ihre Einwilligung durch den Klick (Art.&nbsp;6 Abs.&nbsp;1 lit.&nbsp;a DSGVO, §&nbsp;25 Abs.&nbsp;1 TDDDG). Laden Sie die Seite neu, ist die Verbindung zu YouTube wieder getrennt. Gespeicherte Cookies löschen Sie in Ihrem Browser. Mehr steht in der <a href="https://policies.google.com/privacy?hl=de" rel="noopener">Datenschutzerklärung von Google</a>.</p>
+<h2>8. Menschen auf meinen Fotos</h2>
+<p>Ich zeige hier Fotos von Konzerten, Veranstaltungen, Demonstrationen und Aufträgen. Darauf sind Menschen zu sehen. Rechtsgrundlage ist je nach Foto die Einwilligung der Abgebildeten (Art.&nbsp;6 Abs.&nbsp;1 lit.&nbsp;a DSGVO) oder mein berechtigtes Interesse, meine Arbeit zu zeigen (Art.&nbsp;6 Abs.&nbsp;1 lit.&nbsp;f DSGVO, §§&nbsp;22 und 23 KunstUrhG).</p>
+<p>Sie erkennen sich auf einem Foto und möchten das nicht? Schreiben Sie mir kurz, welches es ist. Ich prüfe es und nehme es herunter, wenn Ihre Interessen überwiegen oder Sie Ihre Einwilligung zurückziehen.</p>
+<h2>9. Instagram</h2>
+<p>Der Verweis auf mein Instagram-Profil ist ein einfacher Link. Instagram erhält erst Daten, wenn Sie ihn anklicken.</p>
+<h2>10. Ihre Rechte</h2>
+<ul><li>Auskunft über Ihre gespeicherten Daten (Art.&nbsp;15 DSGVO)</li><li>Berichtigung falscher Daten (Art.&nbsp;16 DSGVO)</li><li>Löschung (Art.&nbsp;17 DSGVO) und Einschränkung der Verarbeitung (Art.&nbsp;18 DSGVO)</li><li>Übertragung Ihrer Daten (Art.&nbsp;20 DSGVO)</li><li>Widerruf einer Einwilligung, jederzeit für die Zukunft (Art.&nbsp;7 Abs.&nbsp;3 DSGVO). Was bis dahin geschehen ist, bleibt rechtmäßig.</li></ul>
+<p>Eine kurze Nachricht an mich genügt.</p>
+<p class="achtung"><strong>Ihr Widerspruchsrecht:</strong> Verarbeite ich Daten auf Grundlage meines berechtigten Interesses (Art.&nbsp;6 Abs.&nbsp;1 lit.&nbsp;f DSGVO), können Sie dem aus Gründen, die sich aus Ihrer besonderen Situation ergeben, jederzeit widersprechen (Art.&nbsp;21 DSGVO).</p>
+<p>Sie können sich außerdem bei einer Aufsichtsbehörde beschweren. Für mich zuständig ist die Landesbeauftragte für Datenschutz und Informationsfreiheit Nordrhein-Westfalen, Kavalleriestraße 2 bis 4, 40213 Düsseldorf, <a href="https://www.ldi.nrw.de/" rel="noopener">www.ldi.nrw.de</a>.</p>
+<h2>11. Stand</h2>
+<p>Dezember 2026. Ich passe diese Erklärung an, wenn sich die Website oder die Rechtslage ändert.</p>
+</article>
+</main>
+<script type="module" src="js/seite.js"></script>
+<footer class="fuss" data-ton="dunkel">
+  <div class="oben">
+    <address><span class="direkt"><span>Tel.:</span> <a href="tel:+4917621951870">+49 176 21951870</a></span><span class="direkt"><span>E-Mail:</span> <a href="mailto:aaronkarasekfoto@gmail.com">aaronkarasekfoto@gmail.com</a></span><span class="leise">Düsseldorf, Einsätze in NRW und bundesweit</span></address>
+    <nav aria-label="Fußbereich"><a href="portfolio.html">Portfolio</a><a href="buchen.html">Termin anfragen</a><a href="https://instagram.com/aaron.views" rel="noopener">Instagram</a><a href="impressum.html">Impressum</a><a href="datenschutz.html">Datenschutz</a><a href="agb.html">AGB</a></nav>
+  </div>
+  <p class="name" aria-hidden="true">Aaron Views</p>
+</footer>
+</body>
+</html>

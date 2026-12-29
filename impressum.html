@@ -1,0 +1,53 @@
+<!doctype html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Impressum | Aaron Views</title>
+<meta name="description" content="Impressum von Aaron Views, Aaron Karasek, Düsseldorf.">
+<link rel="canonical" href="https://houlaaron.github.io/impressum.html">
+<meta property="og:type" content="website"><meta property="og:locale" content="de_DE"><meta property="og:title" content="Impressum | Aaron Views"><meta property="og:description" content="Impressum von Aaron Views, Aaron Karasek, Düsseldorf."><meta property="og:url" content="https://houlaaron.github.io/impressum.html"><meta property="og:image" content="https://houlaaron.github.io/img/teilen.jpg"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630"><meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#D3D7D9">
+<link rel="icon" href="img/zeichen.svg" type="image/svg+xml"><link rel="icon" href="img/zeichen.png" type="image/png" sizes="64x64"><link rel="apple-touch-icon" href="img/zeichen-180.png">
+<link rel="preload" href="schrift/archivo.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="css/stil.css">
+
+<script>/* Seitenübergang: vom Einstieg ins Portfolio wandert das große Wort mit. Wer sehr schnell weiterklickt, bricht den Übergang ab, das ist kein Fehler. Muss vor dem ersten Bild stehen */
+const benannt = (e, v) => { if (!e) return; const r = e.getBoundingClientRect(); if (r.bottom < 0 || r.top > innerHeight) return; e.style.viewTransitionName = 'wort'; v.finished.catch(() => {}).then(() => { e.style.viewTransitionName = ''; }); };
+const bereich = u => (new URL(u).hash || '#konzert').slice(1).replace(/\W/g, '');
+addEventListener('pageswap', e => { const v = e.viewTransition, z = e.activation && e.activation.entry && e.activation.entry.url; if (v && z && z.includes('portfolio.html')) benannt(document.querySelector(`.davor:not([hidden]) .${bereich(z)} .satz b`) || document.querySelector(`.szene.${bereich(z)} .satz b`), v); });
+addEventListener('pagereveal', e => { if (e.viewTransition) benannt(document.querySelector(`.k-${bereich(location.href)} .wort b`), e.viewTransition); });
+for (const n of ['pageswap', 'pagereveal']) addEventListener(n, e => { const v = e.viewTransition; if (v) for (const x of [v.ready, v.finished, v.updateCallbackDone]) x.catch(() => {}); });</script>
+</head>
+<body>
+<a class="sprung" href="#inhalt">Zum Inhalt springen</a>
+<header class="kopf">
+  <a class="marke" href="./">Aaron Views</a>
+  <nav aria-label="Hauptmenü"><a href="portfolio.html">Portfolio</a><a href="./#leistungen">Leistungen</a><a href="./#film">Film</a><a class="tel" href="tel:+4917621951870">+49 176 21951870</a></nav>
+  <button class="menue-knopf" type="button">Menü</button>
+  <a class="knopf" href="buchen.html">Termin anfragen</a>
+</header>
+<dialog class="menue" aria-label="Menü"><button class="zu" type="button">Schließen</button>
+  <nav aria-label="Menü"><a href="./">Start</a><a href="portfolio.html">Portfolio</a><a href="./#leistungen">Leistungen</a><a href="./#film">Film</a><a href="buchen.html">Termin anfragen</a></nav>
+  <address><a href="tel:+4917621951870">+49 176 21951870</a><a href="mailto:aaronkarasekfoto@gmail.com">aaronkarasekfoto@gmail.com</a></address></dialog>
+<main id="inhalt" class="recht haus" data-ton="hell">
+<h1 class="gross">Impressum</h1>
+<article>
+<h2>Angaben gemäß § 5 DDG</h2>
+<p>Aaron Karasek<br>Joachimstraße 47<br>40547 Düsseldorf</p>
+<h2>Kontakt</h2>
+<p>Telefon: <a href="tel:+4917621951870">+49 176 21951870</a><br>E-Mail: <a href="mailto:aaronkarasekfoto@gmail.com">aaronkarasekfoto@gmail.com</a></p>
+<h2>Schrift</h2>
+<p>Archivo, The Archivo Project Authors, <a href="schrift/OFL.txt">SIL Open Font License 1.1</a>.</p>
+</article>
+</main>
+<script type="module" src="js/seite.js"></script>
+<footer class="fuss" data-ton="dunkel">
+  <div class="oben">
+    <address><span class="direkt"><span>Tel.:</span> <a href="tel:+4917621951870">+49 176 21951870</a></span><span class="direkt"><span>E-Mail:</span> <a href="mailto:aaronkarasekfoto@gmail.com">aaronkarasekfoto@gmail.com</a></span><span class="leise">Düsseldorf, Einsätze in NRW und bundesweit</span></address>
+    <nav aria-label="Fußbereich"><a href="portfolio.html">Portfolio</a><a href="buchen.html">Termin anfragen</a><a href="https://instagram.com/aaron.views" rel="noopener">Instagram</a><a href="impressum.html">Impressum</a><a href="datenschutz.html">Datenschutz</a><a href="agb.html">AGB</a></nav>
+  </div>
+  <p class="name" aria-hidden="true">Aaron Views</p>
+</footer>
+</body>
+</html>

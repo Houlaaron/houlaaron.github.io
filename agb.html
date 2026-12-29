@@ -1,0 +1,205 @@
+<!doctype html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>AGB | Aaron Views</title>
+<meta name="description" content="Allgemeine Geschäftsbedingungen von Aaron Views.">
+<link rel="canonical" href="https://houlaaron.github.io/agb.html">
+<meta property="og:type" content="website"><meta property="og:locale" content="de_DE"><meta property="og:title" content="AGB | Aaron Views"><meta property="og:description" content="Allgemeine Geschäftsbedingungen von Aaron Views."><meta property="og:url" content="https://houlaaron.github.io/agb.html"><meta property="og:image" content="https://houlaaron.github.io/img/teilen.jpg"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630"><meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#D3D7D9">
+<link rel="icon" href="img/zeichen.svg" type="image/svg+xml"><link rel="icon" href="img/zeichen.png" type="image/png" sizes="64x64"><link rel="apple-touch-icon" href="img/zeichen-180.png">
+<link rel="preload" href="schrift/archivo.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="css/stil.css">
+
+<script>/* Seitenübergang: vom Einstieg ins Portfolio wandert das große Wort mit. Wer sehr schnell weiterklickt, bricht den Übergang ab, das ist kein Fehler. Muss vor dem ersten Bild stehen */
+const benannt = (e, v) => { if (!e) return; const r = e.getBoundingClientRect(); if (r.bottom < 0 || r.top > innerHeight) return; e.style.viewTransitionName = 'wort'; v.finished.catch(() => {}).then(() => { e.style.viewTransitionName = ''; }); };
+const bereich = u => (new URL(u).hash || '#konzert').slice(1).replace(/\W/g, '');
+addEventListener('pageswap', e => { const v = e.viewTransition, z = e.activation && e.activation.entry && e.activation.entry.url; if (v && z && z.includes('portfolio.html')) benannt(document.querySelector(`.davor:not([hidden]) .${bereich(z)} .satz b`) || document.querySelector(`.szene.${bereich(z)} .satz b`), v); });
+addEventListener('pagereveal', e => { if (e.viewTransition) benannt(document.querySelector(`.k-${bereich(location.href)} .wort b`), e.viewTransition); });
+for (const n of ['pageswap', 'pagereveal']) addEventListener(n, e => { const v = e.viewTransition; if (v) for (const x of [v.ready, v.finished, v.updateCallbackDone]) x.catch(() => {}); });</script>
+</head>
+<body>
+<a class="sprung" href="#inhalt">Zum Inhalt springen</a>
+<header class="kopf">
+  <a class="marke" href="./">Aaron Views</a>
+  <nav aria-label="Hauptmenü"><a href="portfolio.html">Portfolio</a><a href="./#leistungen">Leistungen</a><a href="./#film">Film</a><a class="tel" href="tel:+4917621951870">+49 176 21951870</a></nav>
+  <button class="menue-knopf" type="button">Menü</button>
+  <a class="knopf" href="buchen.html">Termin anfragen</a>
+</header>
+<dialog class="menue" aria-label="Menü"><button class="zu" type="button">Schließen</button>
+  <nav aria-label="Menü"><a href="./">Start</a><a href="portfolio.html">Portfolio</a><a href="./#leistungen">Leistungen</a><a href="./#film">Film</a><a href="buchen.html">Termin anfragen</a></nav>
+  <address><a href="tel:+4917621951870">+49 176 21951870</a><a href="mailto:aaronkarasekfoto@gmail.com">aaronkarasekfoto@gmail.com</a></address></dialog>
+<main id="inhalt" class="recht haus" data-ton="hell">
+<h1 class="gross">Allgemeine Geschäfts&shy;bedingungen</h1>
+<article>
+<h2>1. Geltungsbereich</h2>
+<p>
+Diese Allgemeinen Geschäftsbedingungen (AGB) gelten für alle Verträge, Lieferungen und Leistungen zwischen
+<strong>Aaron Karasek</strong> (nachfolgend „Auftragnehmer“) und dem Auftraggeber (nachfolgend „Kunde“) im Bereich
+Fotografie, Videoproduktion sowie damit zusammenhängenden Dienstleistungen (z. B. Postproduktion/Editing, Retusche,
+Color Grading, Datenaufbereitung, Lieferung digitaler Dateien).
+</p>
+<p>
+Abweichende Bedingungen des Kunden werden nur Vertragsbestandteil, wenn der Auftragnehmer ihrer Geltung ausdrücklich
+schriftlich zustimmt. Gesetzliche Verbraucherrechte bleiben unberührt.
+</p>
+<h2>2. Angebot, Vertragsschluss, Leistungsbeschreibung</h2>
+<p>
+Angebote des Auftragnehmers sind freibleibend, sofern sie nicht ausdrücklich als verbindlich bezeichnet sind.
+Ein Vertrag kommt zustande durch (a) schriftliche Auftragsbestätigung (E-Mail ausreichend), (b) schriftliche Annahme
+eines Angebots durch den Kunden oder (c) Beginn der Leistungserbringung.
+</p>
+<p>
+Der Leistungsumfang ergibt sich aus dem Angebot/der Auftragsbestätigung (z. B. Anzahl Stunden, Anzahl Motive,
+Umfang Postproduktion, Lieferformat, Lieferfrist, Einsatzort). Nachträgliche Änderungen/Erweiterungen bedürfen
+einer schriftlichen Vereinbarung und können Mehrkosten verursachen.
+</p>
+<h2>3. Mitwirkungspflichten des Kunden</h2>
+<p>
+Der Kunde stellt sicher, dass alle zur Durchführung des Auftrags erforderlichen Informationen rechtzeitig vorliegen
+(z. B. Ablaufplan, Ansprechpartner vor Ort, Zugang zu Locations, Genehmigungen, Hausrechte).
+</p>
+<p>
+Der Kunde ist – sofern erforderlich – verantwortlich für die Einholung von erforderlichen Rechten und Einwilligungen
+Dritter (z. B. Location-Freigaben, Hausrecht, Dreh-/Fotoerlaubnis, Einwilligungen abgebildeter Personen), soweit dies
+nicht ausdrücklich als Leistung des Auftragnehmers vereinbart ist.
+</p>
+<h2>4. Termine, Wetter, höhere Gewalt</h2>
+<p>
+Vereinbarte Termine sind verbindlich. Bei Outdoor-Produktionen kann witterungsbedingt eine Verschiebung erforderlich
+sein. In diesem Fall stimmen die Parteien einen Ersatztermin ab; bereits angefallene Aufwände (z. B. Anfahrt,
+Vorbereitungszeit, gebuchte Dienstleister) können berechnet werden, sofern der Auftragnehmer die Gründe nicht zu vertreten hat.
+</p>
+<p>
+Ereignisse höherer Gewalt (z. B. Unwetter, behördliche Anordnungen, Krankheit/Unfall, Verkehrsereignisse, Streiks)
+berechtigen den Auftragnehmer, Termine angemessen zu verschieben. Schadensersatzansprüche sind insoweit ausgeschlossen,
+soweit gesetzlich zulässig.
+</p>
+<h2>5. Vergütung, Reisekosten, Spesen</h2>
+<p>
+Es gelten die im Angebot/der Auftragsbestätigung genannten Preise. Alle Preise verstehen sich – sofern nicht anders
+ausgewiesen – in Euro. Bei längeren Produktionen oder größeren Projekten kann eine angemessene Anzahlung vereinbart werden.
+</p>
+<p>
+Reisezeiten, Reisekosten (z. B. Bahn/Flug, Kilometerpauschale), Parkgebühren, Maut, Unterkunft sowie Spesen können
+gesondert berechnet werden, sofern dies im Angebot vorgesehen ist oder der Einsatzort dies erforderlich macht.
+</p>
+<h2>6. Zahlungsbedingungen, Verzug</h2>
+<p>
+Rechnungen sind – sofern nicht anders vereinbart – innerhalb von <strong>10 Kalendertagen</strong> ab Rechnungsdatum
+ohne Abzug fällig. Bei Zahlungsverzug gelten die gesetzlichen Verzugszinsen. Der Auftragnehmer ist berechtigt,
+weitere Leistungen bis zum vollständigen Zahlungseingang zurückzuhalten.
+</p>
+<h2>7. Stornierung / Verschiebung durch den Kunden</h2>
+<p>
+Stornierungen bedürfen der Textform (z. B. E-Mail). Bei Stornierung kann der Auftragnehmer eine angemessene Pauschale
+für bereits erbrachte Leistungen und entgangenen Gewinn verlangen, sofern kein Ersatztermin vereinbart wird.
+Soweit nicht anders vereinbart, gelten folgende Pauschalen bezogen auf das vereinbarte Netto-Honorar:
+</p>
+<ul>
+<li>bis 14 Tage vor Termin: <strong>30%</strong></li>
+<li>13 bis 7 Tage vor Termin: <strong>50%</strong></li>
+<li>6 bis 2 Tage vor Termin: <strong>80%</strong></li>
+<li>unter 48 Stunden / Nichterscheinen: <strong>100%</strong></li>
+</ul>
+<p>
+Dem Kunden bleibt der Nachweis vorbehalten, dass kein oder ein wesentlich geringerer Schaden entstanden ist.
+Bereits gebuchte Drittdienstleister/Locations o. Ä. werden zusätzlich nach Aufwand bzw. gemäß deren Bedingungen berechnet.
+</p>
+<h2>8. Leistungserbringung, künstlerische Gestaltung, Rohdaten</h2>
+<p>
+Der Auftragnehmer erbringt die Leistung mit der gebotenen Sorgfalt. Der Kunde erkennt an, dass Foto-/Videoarbeiten
+einen künstlerischen Gestaltungsspielraum beinhalten (z. B. Bildauswahl, Perspektive, Schnitt, Color Grading, Retusche).
+Reklamationen hinsichtlich Stil/Ästhetik sind ausgeschlossen, sofern die Leistung nicht objektiv mangelhaft ist.
+</p>
+<p>
+Die Herausgabe von <strong>Rohdaten/RAW-Dateien</strong>, ungeschnittenem Videomaterial oder Projektdateien
+(z. B. Premiere/After Effects) ist <strong>nicht</strong> Bestandteil des Vertrags, sofern nicht ausdrücklich
+schriftlich vereinbart. Der Auftragnehmer ist zur Archivierung von Rohdaten nicht verpflichtet.
+</p>
+<h2>9. Lieferung, Korrekturen, Abnahme</h2>
+<p>
+Die Lieferung erfolgt digital (z. B. Download-Link) oder in anderer vereinbarter Form. Lieferfristen sind nur verbindlich,
+wenn sie schriftlich zugesagt wurden und der Kunde seinen Mitwirkungspflichten nachkommt.
+</p>
+<p>
+Sofern im Angebot enthalten, ist <strong>eine</strong> Korrekturrunde (Feinschliff) für Videos/Edits bzw. eine übliche
+Auswahl-/Korrektur (z. B. kleine Retuschen) für Fotos enthalten. Weitere Änderungen (z. B. umfangreiche Schnittänderungen,
+zusätzliche Motive, zusätzliche Retusche) werden nach Aufwand berechnet.
+</p>
+<p>
+Der Kunde prüft die gelieferten Ergebnisse zeitnah. Bei offensichtlichen Mängeln ist der Auftragnehmer unverzüglich zu informieren,
+damit eine Nachbesserung erfolgen kann. Gesetzliche Gewährleistungsrechte bleiben unberührt.
+</p>
+<h2>10. Nutzungsrechte, Urheberrecht, Namensnennung</h2>
+<p>
+Sämtliche Urheberrechte an den erstellten Foto-/Videoarbeiten verbleiben beim Auftragnehmer. Der Kunde erhält – nach vollständiger
+Zahlung – die im Vertrag vereinbarten Nutzungsrechte (einfach, räumlich/zeitlich/inhaltsmäßig beschränkt) für die benannten Zwecke
+(z. B. Website, Social Media, PR, interne Kommunikation).
+</p>
+<p>
+Eine Weitergabe an Dritte, der Verkauf, die Übertragung von Nutzungsrechten oder die Nutzung für andere als die vereinbarten Zwecke
+bedarf einer gesonderten schriftlichen Vereinbarung. Veränderungen, Filter, starke Bearbeitungen oder verfremdende Zuschnitte sind
+nur zulässig, soweit sie den Charakter des Werkes nicht entstellen oder schriftlich freigegeben wurden.
+</p>
+<p>
+Der Auftragnehmer darf – soweit branchenüblich und zumutbar – als Urheber genannt werden (z. B. „Foto/Video: Aaron Views“). Bei Social
+Media ist eine Verlinkung/Tagging wünschenswert, jedoch keine zwingende Voraussetzung, sofern nicht ausdrücklich vereinbart.
+</p>
+<h2>11. Persönlichkeitsrechte / Einwilligungen abgebildeter Personen</h2>
+<p>
+Für die Veröffentlichung von Personenaufnahmen (insbesondere bei Portraits, Hochzeiten, privaten Events) sind ggf. Einwilligungen
+der abgebildeten Personen erforderlich. Sofern nicht anders vereinbart, liegt die Verantwortung für das Einholen solcher Einwilligungen
+beim Kunden, insbesondere wenn der Kunde die Aufnahmen veröffentlicht oder Dritten zur Veröffentlichung bereitstellt.
+</p>
+<p>
+Der Auftragnehmer wird Aufnahmen in seinem Portfolio/zu Referenzzwecken nur verwenden, wenn dies rechtlich zulässig ist
+oder der Kunde/Betroffene eingewilligt hat. Der Kunde kann der Referenznutzung jederzeit für die Zukunft in Textform widersprechen.
+</p>
+<h2>12. Referenznutzung (Portfolio, Website, Social Media)</h2>
+<p>
+Sofern es sich um kommerzielle Produktionen handelt (z. B. Unternehmens-/Event-/PR-Aufträge) darf der Auftragnehmer die Arbeiten
+nach Veröffentlichung durch den Kunden in angemessener Form als Referenz (Website, Showreel, Social Media, Pitch-Unterlagen) nutzen,
+sofern dem keine berechtigten Interessen des Kunden entgegenstehen oder schriftlich anders vereinbart wurde.
+</p>
+<h2>13. Haftung</h2>
+<p>
+Der Auftragnehmer haftet für Schäden nur bei Vorsatz und grober Fahrlässigkeit. Bei einfacher Fahrlässigkeit haftet der Auftragnehmer
+nur bei Verletzung wesentlicher Vertragspflichten (Kardinalpflichten) und begrenzt auf den vertragstypischen, vorhersehbaren Schaden.
+Die Haftung für entgangenen Gewinn ist ausgeschlossen, soweit gesetzlich zulässig.
+</p>
+<p>
+Für Datenverluste haftet der Auftragnehmer nur, wenn der Kunde angemessene Datensicherungsmaßnahmen getroffen hat und der Schaden auch
+bei ordnungsgemäßer Sicherung nicht eingetreten wäre.
+</p>
+<h2>14. Datenschutz</h2>
+<p>
+Personenbezogene Daten werden ausschließlich zur Vertragsabwicklung und Kommunikation verarbeitet. Details sind der Datenschutzerklärung
+auf dieser Website zu entnehmen.
+</p>
+<h2>15. Schlussbestimmungen</h2>
+<p>
+Es gilt das Recht der Bundesrepublik Deutschland. Für Verbraucher gilt diese Rechtswahl nur, soweit dadurch keine zwingenden
+Verbraucherschutzvorschriften des Staates, in dem der Verbraucher seinen gewöhnlichen Aufenthalt hat, entzogen werden.
+</p>
+<p>
+Ist der Kunde Kaufmann, juristische Person des öffentlichen Rechts oder öffentlich-rechtliches Sondervermögen, ist Düsseldorf Gerichtsstand
+für alle Streitigkeiten aus dem Vertragsverhältnis. Andernfalls gelten die gesetzlichen Gerichtsstände.
+</p>
+<p>
+Sollten einzelne Bestimmungen dieser AGB ganz oder teilweise unwirksam sein oder werden, bleibt die Wirksamkeit der übrigen Bestimmungen
+unberührt.
+</p>
+</article>
+</main>
+<script type="module" src="js/seite.js"></script>
+<footer class="fuss" data-ton="dunkel">
+  <div class="oben">
+    <address><span class="direkt"><span>Tel.:</span> <a href="tel:+4917621951870">+49 176 21951870</a></span><span class="direkt"><span>E-Mail:</span> <a href="mailto:aaronkarasekfoto@gmail.com">aaronkarasekfoto@gmail.com</a></span><span class="leise">Düsseldorf, Einsätze in NRW und bundesweit</span></address>
+    <nav aria-label="Fußbereich"><a href="portfolio.html">Portfolio</a><a href="buchen.html">Termin anfragen</a><a href="https://instagram.com/aaron.views" rel="noopener">Instagram</a><a href="impressum.html">Impressum</a><a href="datenschutz.html">Datenschutz</a><a href="agb.html">AGB</a></nav>
+  </div>
+  <p class="name" aria-hidden="true">Aaron Views</p>
+</footer>
+</body>
+</html>
