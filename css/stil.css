@@ -121,11 +121,15 @@ html:not(.bereit) .kopf::before{transition:none}   /* beim Laden kein Überblend
 .ruf-an{display:none}
 @media (max-width:1100px){.ruf-an{display:inline-flex}}
 @media (max-width:1100px) and (min-aspect-ratio:1/1) and (max-height:760px){.ruf-an{display:none}}   /* flaches Fenster: der Text darf nicht ins Wort laufen, die Nummer steht im Menü und unten */
-@media (min-aspect-ratio:1/1) and (max-height:660px){.szene .mehr-platz{display:none}}
-@media (min-aspect-ratio:1/1) and (max-height:580px){.daneben p:first-child{display:none}}
+/* Der Nutzen steht vorn und für sich. Flaches Fenster: breitere Spalte, dann fallen Referenzen und Beruf weg, sonst liefe der Text ins große Wort */
+.nutzen{display:block;font-weight:680;margin-bottom:.35em}
+@media (min-aspect-ratio:1/1) and (max-height:900px){.daneben{width:min(25em,34.5cqw)}}
+@media (min-aspect-ratio:1/1) and (max-height:760px),(min-aspect-ratio:1/1) and (max-width:1300px) and (max-height:900px){.szene .mehr-platz{display:none}}
+@media (min-aspect-ratio:1/1) and (max-height:660px),(min-aspect-ratio:1/1) and (max-width:1200px) and (max-height:820px){.szene .beruf{display:none}}
+@media (min-aspect-ratio:1/1) and (max-height:580px),(min-aspect-ratio:1/1) and (max-width:1100px) and (max-height:600px){.daneben p:first-child{display:none}}
 .zusage{display:block;font-weight:680;margin-top:.3em}
 .szene .taten{display:flex;flex-wrap:wrap;align-items:center;gap:8px 24px}
-@media (max-width:374px){.szene .taten{gap:8px 14px}}
+@media (max-width:374px),(max-width:1100px) and (min-aspect-ratio:1/1){.szene .taten{gap:8px 14px}}
 /* Standbild: die Karte beginnt bei 33 % der Bildhöhe. Sie soll nur den Fuß des Wortes berühren und darunter den Platz füllen */
 .haengt{--frei:calc(100cqh - var(--guck) - var(--kopf) - 10px - 2.5cqw - .62*var(--fs));position:absolute;right:1.6cqw;bottom:calc(var(--guck) - 34px);height:min(calc(var(--frei)/.668),57cqw);width:auto;max-width:none;mask-image:linear-gradient(transparent,#000 12%)}
 /* Hochformat: Wort oben, Pass fast über die ganze Breite, darunter Text und Knöpfe */
@@ -134,8 +138,8 @@ html:not(.bereit) .kopf::before{transition:none}   /* beim Laden kein Überblend
   .daneben{right:var(--r);width:auto;bottom:calc(var(--guck) + clamp(12px,2.6cqh,34px))}
   .haengt{--text:190px;right:auto;left:53%;translate:-50% 0;height:min(calc((var(--frei) - var(--text) - 8px)/.668),106cqw);bottom:calc(var(--guck) + var(--text) - 12px)}
 }
-@media (max-aspect-ratio:1/1){.event .haengt{--text:244px}}
-@media (min-width:700px) and (max-aspect-ratio:1/1){.daneben{grid-template-columns:minmax(0,1fr) minmax(0,1fr);align-items:end;gap:36px}.event .haengt{--text:190px}}
+@media (max-aspect-ratio:1/1){.event .haengt{--text:292px}}
+@media (min-width:700px) and (max-aspect-ratio:1/1){.daneben{grid-template-columns:minmax(0,1fr) minmax(0,1fr);align-items:end;gap:36px}.event .haengt{--text:216px}}
 /* .laeuft: jedes Blatt bleibt oben liegen, bis das nächste es zugedeckt hat */
 .laeuft::after{content:'';display:block;height:100vh;height:100svh}   /* ein Block, kein Innenabstand: nur so bleibt auch das letzte Blatt liegen, bis es zugedeckt ist */
 .laeuft .szene{position:sticky;top:0}
@@ -331,9 +335,9 @@ html:not(.bereit) .kopf::before{transition:none}   /* beim Laden kein Überblend
 }
 
 /* Kleine Handys: weniger Text, damit der Pass Platz behält */
-@media (max-aspect-ratio:1/1) and (max-height:760px){.mehr-platz{display:none}.haengt{--text:188px}.event .haengt{--text:236px}}
-@media (max-width:374px){.konzert .haengt{--text:214px}}
-@media (max-width:350px){.event .haengt{--text:280px}.portrait .haengt{--text:216px}}
+@media (max-aspect-ratio:1/1) and (max-height:760px){.mehr-platz,.beruf{display:none}.haengt{--text:188px}.event .haengt{--text:236px}}
+@media (max-width:374px){.konzert .haengt,.portrait .haengt{--text:214px}}
+@media (max-width:350px){.event .haengt{--text:322px}.portrait .haengt{--text:216px}}
 @media (max-aspect-ratio:1/1) and (max-height:600px){.daneben p:first-child{display:none}}
 @media (max-height:500px){.szene{min-height:340px}.daneben p:first-child,.ruf-an{display:none}}
 
@@ -486,6 +490,7 @@ html:not(.bereit) .kopf::before{transition:none}   /* beim Laden kein Überblend
 .dokuwand .hinweis{font-size:15px}
 /* Ausgang nach den Dokus: nur noch der Knopf, darunter kommt der Fuß */
 .ausgang{display:flex;flex-wrap:wrap;align-items:center;gap:18px 28px;padding:0 var(--rand) clamp(56px,10svh,110px);font-size:clamp(17px,1.25vw,22px)}
+.ausgang strong{flex-basis:100%;max-width:22em}
 .ausgang span a{font-weight:650;white-space:nowrap}
 /* Hochformat: Wort, Satz, Knopf, dann das Leitfoto über die Kante */
 @media (max-aspect-ratio:1/1){

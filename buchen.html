@@ -10,8 +10,8 @@
 <meta name="theme-color" content="#D3D7D9">
 <link rel="icon" href="img/zeichen.svg" type="image/svg+xml"><link rel="icon" href="img/zeichen.png" type="image/png" sizes="64x64"><link rel="apple-touch-icon" href="img/zeichen-180.png">
 <link rel="preload" href="schrift/archivo.woff2" as="font" type="font/woff2" crossorigin>
-<script type="importmap">{"imports":{"/js/ablauf.js":"/js/ablauf.js?v=baa7cbf9a0","/js/buchen.js":"/js/buchen.js?v=baa7cbf9a0","/js/daten.js":"/js/daten.js?v=baa7cbf9a0","/js/einstieg.js":"/js/einstieg.js?v=baa7cbf9a0","/js/pass.js":"/js/pass.js?v=baa7cbf9a0","/js/pass3d.js":"/js/pass3d.js?v=baa7cbf9a0","/js/portfolio.js":"/js/portfolio.js?v=baa7cbf9a0","/js/schau.js":"/js/schau.js?v=baa7cbf9a0","/js/seite.js":"/js/seite.js?v=baa7cbf9a0","/js/start.js":"/js/start.js?v=baa7cbf9a0"}}</script>
-<link rel="stylesheet" href="css/stil.css?v=baa7cbf9a0">
+<script type="importmap">{"imports":{"/js/ablauf.js":"/js/ablauf.js?v=984bbee485","/js/buchen.js":"/js/buchen.js?v=984bbee485","/js/daten.js":"/js/daten.js?v=984bbee485","/js/einstieg.js":"/js/einstieg.js?v=984bbee485","/js/pass.js":"/js/pass.js?v=984bbee485","/js/pass3d.js":"/js/pass3d.js?v=984bbee485","/js/portfolio.js":"/js/portfolio.js?v=984bbee485","/js/schau.js":"/js/schau.js?v=984bbee485","/js/seite.js":"/js/seite.js?v=984bbee485","/js/start.js":"/js/start.js?v=984bbee485"}}</script>
+<link rel="stylesheet" href="css/stil.css?v=984bbee485">
 
 <script>/* Seitenübergang: vom Einstieg ins Portfolio wandert das große Wort mit. Wer sehr schnell weiterklickt, bricht den Übergang ab, das ist kein Fehler. Muss vor dem ersten Bild stehen */
 const benannt = (e, v) => { if (!e) return; const r = e.getBoundingClientRect(); if (r.bottom < 0 || r.top > innerHeight) return; e.style.viewTransitionName = 'wort'; v.finished.catch(() => {}).then(() => { e.style.viewTransitionName = ''; }); };
@@ -47,7 +47,7 @@ for (const n of ['pageswap', 'pagereveal']) addEventListener(n, e => { const v =
         <div class="feld" role="group" aria-labelledby="t-bedarf"><span class="titel" id="t-bedarf">Das brauche ich</span><div class="chips"><label class="chip"><input type="checkbox" name="Bedarf" value="Fotos">Fotos</label><label class="chip"><input type="checkbox" name="Bedarf" value="Video">Video</label><label class="chip"><input type="checkbox" name="Bedarf" value="Ton">Ton</label><label class="chip"><input type="checkbox" name="Bedarf" value="Social Clips">Social Clips</label><label class="chip"><input type="checkbox" name="Bedarf" value="Beratung">Beratung</label></div></div>
         <div class="feld" role="group" aria-labelledby="t-dauer"><span class="titel" id="t-dauer">Dauer</span><div class="chips"><label class="chip"><input type="radio" name="Dauer" value="Bis 2 Stunden">Bis 2 Stunden</label><label class="chip"><input type="radio" name="Dauer" value="Halber Tag">Halber Tag</label><label class="chip"><input type="radio" name="Dauer" value="Ein Abend">Ein Abend</label><label class="chip"><input type="radio" name="Dauer" value="Ganzer Tag">Ganzer Tag</label><label class="chip"><input type="radio" name="Dauer" value="Mehrere Tage">Mehrere Tage</label><label class="chip"><input type="radio" name="Dauer" value="Noch offen">Noch offen</label></div></div>
         <div class="feld" role="group" aria-labelledby="t-eilt"><span class="titel" id="t-eilt">Bis wann brauchen Sie das Ergebnis? <small>(freiwillig)</small></span><div class="chips"><label class="chip"><input type="radio" name="Lieferwunsch" value="Noch am selben Tag">Noch am selben Tag</label><label class="chip"><input type="radio" name="Lieferwunsch" value="Nach ein paar Tagen">Nach ein paar Tagen</label><label class="chip"><input type="radio" name="Lieferwunsch" value="Kein Zeitdruck">Kein Zeitdruck</label></div></div>
-        <p>Der Preis richtet sich nach Dauer, Nachbearbeitung, Nutzung und Anfahrt. Sie bekommen ihn vorab im Angebot.</p>
+        <p>Den Preis bekommen Sie vorab im Angebot. Er richtet sich nach Dauer, Nachbearbeitung, Nutzung und Anfahrt.</p>
       </div></fieldset>
     <fieldset><legend><h1 class="gross" tabindex="-1">Wie erreiche ich Sie?</h1></legend>
       <div class="felder">
@@ -65,7 +65,7 @@ for (const n of ['pageswap', 'pagereveal']) addEventListener(n, e => { const v =
   <div class="danke" hidden><h1 class="riesig" tabindex="-1">Fast fertig, <span></span>.</h1><p class="mittel mass"><span class="lage"></span> Danach haben Sie in maximal 12&nbsp;Stunden eine Antwort.</p><p class="wege"><a class="knopf nochmal"></a><a class="zweit sonst"></a><button class="zweit aendern" type="button">Angaben ändern</button></p><p class="mass"><span class="gekuerzt" hidden>Ihre Nachricht ist zu lang für den Link und steht in Gmail gekürzt.</span> Klappt das nicht? Kopieren Sie den Text und schicken Sie ihn an <a href="mailto:aaronkarasekfoto@gmail.com">aaronkarasekfoto@gmail.com</a>. <button class="zweit kopieren" type="button">Text kopieren</button> <span class="kopiert" role="status"></span></p><dl></dl></div>
   <div class="haken" data-ton="dunkel" data-nur="schmal" data-kopf="klar"><div class="haenger" aria-hidden="true"></div><div class="streifen" aria-hidden="true"><b></b><span></span></div></div>
 </main>
-<script type="module" src="js/buchen.js?v=baa7cbf9a0"></script>
+<script type="module" src="js/buchen.js?v=984bbee485"></script>
 <footer class="fuss" data-ton="dunkel">
   <div class="oben">
     <address><span class="direkt"><span>Tel.:</span> <a href="tel:+4917621951870">+49 176 21951870</a></span><span class="direkt"><span>E-Mail:</span> <a href="mailto:aaronkarasekfoto@gmail.com">aaronkarasekfoto@gmail.com</a></span><span class="leise">Düsseldorf, Einsätze in NRW und bundesweit</span></address>
