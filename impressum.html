@@ -10,8 +10,8 @@
 <meta name="theme-color" content="#D3D7D9">
 <link rel="icon" href="img/zeichen.svg" type="image/svg+xml"><link rel="icon" href="img/zeichen.png" type="image/png" sizes="64x64"><link rel="apple-touch-icon" href="img/zeichen-180.png">
 <link rel="preload" href="schrift/archivo.woff2" as="font" type="font/woff2" crossorigin>
-<script type="importmap">{"imports":{"/js/ablauf.js":"/js/ablauf.js?v=984bbee485","/js/buchen.js":"/js/buchen.js?v=984bbee485","/js/daten.js":"/js/daten.js?v=984bbee485","/js/einstieg.js":"/js/einstieg.js?v=984bbee485","/js/pass.js":"/js/pass.js?v=984bbee485","/js/pass3d.js":"/js/pass3d.js?v=984bbee485","/js/portfolio.js":"/js/portfolio.js?v=984bbee485","/js/schau.js":"/js/schau.js?v=984bbee485","/js/seite.js":"/js/seite.js?v=984bbee485","/js/start.js":"/js/start.js?v=984bbee485"}}</script>
-<link rel="stylesheet" href="css/stil.css?v=984bbee485">
+<script type="importmap">{"imports":{"/js/ablauf.js":"/js/ablauf.js?v=aedd44259b","/js/buchen.js":"/js/buchen.js?v=aedd44259b","/js/daten.js":"/js/daten.js?v=aedd44259b","/js/einstieg.js":"/js/einstieg.js?v=aedd44259b","/js/pass.js":"/js/pass.js?v=aedd44259b","/js/pass3d.js":"/js/pass3d.js?v=aedd44259b","/js/portfolio.js":"/js/portfolio.js?v=aedd44259b","/js/schau.js":"/js/schau.js?v=aedd44259b","/js/seite.js":"/js/seite.js?v=aedd44259b","/js/start.js":"/js/start.js?v=aedd44259b"}}</script>
+<link rel="stylesheet" href="css/stil.css?v=aedd44259b">
 
 <script>/* Seitenübergang: vom Einstieg ins Portfolio wandert das große Wort mit. Wer sehr schnell weiterklickt, bricht den Übergang ab, das ist kein Fehler. Muss vor dem ersten Bild stehen */
 const benannt = (e, v) => { if (!e) return; const r = e.getBoundingClientRect(); if (r.bottom < 0 || r.top > innerHeight) return; e.style.viewTransitionName = 'wort'; v.finished.catch(() => {}).then(() => { e.style.viewTransitionName = ''; }); };
@@ -42,7 +42,7 @@ for (const n of ['pageswap', 'pagereveal']) addEventListener(n, e => { const v =
 <p>Archivo, The Archivo Project Authors, <a href="schrift/OFL.txt">SIL Open Font License 1.1</a>.</p>
 </article>
 </main>
-<script type="module" src="js/seite.js?v=984bbee485"></script>
+<script type="module" src="js/seite.js?v=aedd44259b"></script>
 <footer class="fuss" data-ton="dunkel">
   <div class="oben">
     <address><span class="direkt"><span>Tel.:</span> <a href="tel:+4917621951870">+49 176 21951870</a></span><span class="direkt"><span>E-Mail:</span> <a href="mailto:aaronkarasekfoto@gmail.com">aaronkarasekfoto@gmail.com</a></span><span class="leise">Düsseldorf, Einsätze in NRW und bundesweit</span></address>
